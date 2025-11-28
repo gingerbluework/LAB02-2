@@ -180,3 +180,5 @@ Emoji:
 Markup : Code appears between colons : EMOJICODE:
 
 😷
+
+Linn Latt Yamone 672115506
